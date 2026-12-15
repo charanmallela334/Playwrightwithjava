@@ -96,3 +96,6 @@ console.log("Student Percentage:", studentPercentage, "| Type:", typeof studentP
 console.log("Course Completed:", isCourseCompleted, "| Type:", typeof isCourseCompleted);
 console.log("Student Grade:", studentGrade, "| Type:", typeof studentGrade);
 
+
+console.log("Testing new Git commit");
+
