@@ -99,3 +99,4 @@ console.log("Student Grade:", studentGrade, "| Type:", typeof studentGrade);
 
 console.log("Testing new Git commit");
 
+
